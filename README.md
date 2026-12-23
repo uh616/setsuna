@@ -1,34 +1,35 @@
 <div align="center">
 
 <a href="https://6i6.lol/setsuna">
-  <img src="assets/banner.png" alt="SETSUNA 刹那 — Обсидиановый диспетчер задач для Windows" width="100%" />
+  <img src="assets/banner.png" alt="SETSUNA 刹那 — Obsidian Windows Task Manager" width="100%" />
 </a>
 
 <br /><br />
 
-[![Site](https://img.shields.io/badge/6i6.lol-SETSUNA-050506?style=for-the-badge&labelColor=ff2222)](https://6i6.lol/setsuna)
-[![Wiki](https://img.shields.io/badge/WIKI-手引書-050506?style=for-the-badge&labelColor=18181d)](https://6i6.lol/setsuna/wiki)
+[![Website](https://img.shields.io/badge/6i6.lol-SETSUNA-050506?style=for-the-badge&labelColor=ff2222)](https://6i6.lol/setsuna)
+[![Wiki](https://img.shields.io/badge/WIKI-MANUAL-050506?style=for-the-badge&labelColor=18181d)](https://6i6.lol/setsuna/wiki)
 [![Version](https://img.shields.io/github/v/release/uh616/setsuna?style=for-the-badge&label=VERSION&color=ffffff&labelColor=18181d)](https://github.com/uh616/setsuna/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/uh616/setsuna/total?style=for-the-badge&label=DOWNLOADS&color=ff2222&labelColor=18181d)](https://github.com/uh616/setsuna/releases)
 [![Windows](https://img.shields.io/badge/WINDOWS-10%20%2F%2011%20x64-050506?style=for-the-badge&logo=windows11&logoColor=white&labelColor=18181d)](https://6i6.lol/setsuna)
+[![Donate](https://img.shields.io/badge/DONATE-BOOSTY-ff2222?style=for-the-badge&labelColor=18181d)](https://boosty.to/6i6/donate)
 
 <br />
 
 <h3>
-  <a href="https://6i6.lol/setsuna/SETSUNA.exe">⬇ Скачать SETSUNA.exe (6i6.lol)</a>
+  <a href="https://6i6.lol/setsuna/SETSUNA.exe">⬇ Download SETSUNA.exe (6i6.lol CDN)</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/uh616/setsuna/releases/latest">GitHub Releases</a>
   &nbsp;·&nbsp;
-  <a href="https://6i6.lol/setsuna/wiki">Руководство Wiki</a>
+  <a href="https://6i6.lol/setsuna/wiki">Full Wiki (EN / RU)</a>
   &nbsp;·&nbsp;
-  <a href="https://t.me/solnechniyre6enok">Telegram</a>
+  <a href="#support">Support / Donate</a>
 </h3>
 
 </div>
 
 ---
 
-## 壱 · Интерфейс / Preview
+## 壱 · Interface
 
 <div align="center">
   <img src="assets/preview-pulse.png" alt="SETSUNA Pulse Interface" width="100%" />
@@ -36,71 +37,90 @@
 
 <br />
 
-**SETSUNA (刹那 — «мгновение»)** — обсидиановый диспетчер задач и центр аппаратной телеметрии нового поколения для **Windows 10 / 11 (x64)**.  
-Один портативный файл **`SETSUNA.exe`** (~5.5 МБ), пробуждение из трея за **`<30 мс`**, автообновления напрямую с **[6i6.lol](https://6i6.lol/setsuna)** (с проверкой SHA-256) и **0% облачной телеметрии**.
+**SETSUNA (刹那 — "an instant")** is a native obsidian Task Manager and hardware telemetry hub built in **Rust + Tauri v2** for **Windows 10 / 11 (x64)**.  
+Ships as a single portable **`SETSUNA.exe`** (~5.6 MB) with **`<30 ms`** tray wakeup, direct SHA-256 verified auto-updates from **[6i6.lol](https://6i6.lol/setsuna)**, full **English & Russian** UI, and **0% cloud telemetry**.
 
 ---
 
-## 弐 · Архитектура / Core Modules
+## 弐 · Architecture
 
 <div align="center">
-  <img src="assets/highlights.png" alt="SETSUNA 6 Core Modules" width="100%" />
+  <img src="assets/highlights.png" alt="SETSUNA Six Core Modules" width="100%" />
 </div>
 
 ---
 
-## 参 · SETSUNA против Windows Task Manager
+## 参 · SETSUNA vs Windows Task Manager
 
-| Возможность | SETSUNA 刹那 | Windows Task Manager |
+| Capability | SETSUNA 刹那 | Windows Task Manager |
 | :--- | :---: | :---: |
-| Мгновенный запуск из трея (`<30 мс`) + живая мини-иконка CPU/RAM | **● Есть** | — |
-| 30-дневная история нагрузки в локальной SQLite с топом процессов по минутам | **● Есть** | — *(60 сек)* |
-| Температура, ватты, вентиляторы, частоты, VRAM и NVENC/NVDEC (NVIDIA NVML) | **● Есть** | — |
-| Компактная тепловая карта гибридных ядер CPU (`P-Cores` / `E-Cores`) | **● Есть** | — |
-| Умная расшифровка скриптов (`python · script.py`, `ffmpeg · h264_nvenc`) | **● Есть** | — |
-| 4 вида процессов: Группы, Дерево, 60 FPS Список и визуальная карта **Treemap** | **● Есть** | — |
-| Заморозка процесса (`NtSuspendProcess`), пресеты P/E-ядер и SHA-256 хеш | **● Есть** | — |
-| Разблокировка занятых файлов и папок через **Drag & Drop** | **● Есть** | — |
-| Поиск по портам (`:8080`) и сброс активных TCP-соединений | **● Есть** | — |
-| Быстрое спасение в 1 клик: Standby RAM, звук Windows, Explorer, DNS | **● Есть** | — |
-| Плавающий HUD телеметрии поверх игр и окон (`Ctrl + Shift + M`) | **● Есть** | — |
-| Полная автозагрузка Windows (все 7 источников, включая 32-bit и Store UWP) | **● Есть** | Есть |
-| Замена встроенного Диспетчера задач (`ПКМ` + `Ctrl+Shift+Esc`) с откатом в 1 клик | **● Есть** | — |
-| Автообновления с `6i6.lol` (SHA-256) + опциональный локальный MCP-сервер (`--mcp`) | **● Есть** | — |
+| Instant tray wakeup (`<30 ms`) + live CPU/RAM mini-meter tray icon | **● Built-in** | — |
+| 30-day local SQLite load history with per-minute top process culprits | **● Built-in** | — *(60 sec)* |
+| Live GPU temperature, wattage, fans, clocks, VRAM & NVENC/NVDEC (NVIDIA NVML) | **● Built-in** | — |
+| Compact PDH-free hybrid CPU heatmap (`P-Cores` / `E-Cores`) | **● Built-in** | — |
+| Smart script disambiguation (`python · server.py`, `ffmpeg · h264_nvenc`) | **● Built-in** | — |
+| 4 process views: Grouped, Tree, virtualized 60 FPS Flat list & **Treemap** | **● Built-in** | — |
+| Process suspend (`NtSuspendProcess`), P/E-core presets, auto-rules & SHA-256 | **● Built-in** | — |
+| **Drag & Drop** locked file & folder unlocker (Windows Restart Manager API) | **● Built-in** | — |
+| Port lookup (`:8080`) & active TCP socket termination | **● Built-in** | — |
+| 1-click Quick Rescue: Standby RAM purge, Windows Audio, Explorer & DNS | **● Built-in** | — |
+| Floating obsidian telemetry HUD overlay above games (`Ctrl + Shift + M`) | **● Built-in** | — |
+| Full startup manager across all 7 Windows locations (incl. 32-bit & Store UWP) | **● Built-in** | Built-in |
+| Reversible 1-click Task Manager replacement (`IFEO`) + silent elevated autostart | **● Built-in** | — |
+| Direct SHA-256 auto-updates (`6i6.lol`) + opt-in local read-only MCP (`--mcp`) | **● Built-in** | — |
 
 ---
 
-## 肆 · Быстрый старт / Quick Start
+## 肆 · Quick Start
 
-1. Скачайте **`SETSUNA.exe`** со страницы **[6i6.lol/setsuna](https://6i6.lol/setsuna)** или из **[Releases](https://github.com/uh616/setsuna/releases/latest)**.
-2. Положите файл в постоянную папку (например `C:\Tools\SETSUNA\`) и запустите.
-3. *(Опционально)* Откройте вкладку **«Система → Запуск и Интеграция»** и включите тумблер **«Заменить системный Диспетчер задач Windows (IFEO)»** — после этого правый клик по панели задач → «Диспетчер задач» и `Ctrl + Shift + Esc` будут мгновенно открывать SETSUNA (откат в 1 клик тем же тумблером).
+1. Download **`SETSUNA.exe`** from **[6i6.lol/setsuna](https://6i6.lol/setsuna)** or **[GitHub Releases](https://github.com/uh616/setsuna/releases/latest)**.
+2. Move the binary to a permanent folder (e.g. `C:\Tools\SETSUNA\`) and run it.
+3. *(Optional)* Open **System → Launch & Integration** and flip **Replace Built-In Windows Task Manager (IFEO)** — right-clicking the Taskbar → *Task Manager* and pressing `Ctrl + Shift + Esc` will instantly open SETSUNA (1-click rollback anytime; remember to toggle it off before moving or deleting `SETSUNA.exe`).
 
 ```text
-SHA-256 (v1.0.4): 627863adc9411e37352c536a769906639855c2a56040ad06778e3c44d01b01f2
+SHA-256 (v1.0.5): 5a0b2b1f5cff97b317c79bd7a1877dea804ba6d2e256d602dd6d21c78ded6d0d
 ```
 
-> **Windows SmartScreen:** поскольку SETSUNA — независимая сборка без платного коммерческого EV-сертификата, при первом запуске Windows может показать предупреждение. Нажмите **«Подробнее» → «Выполнить в любом случае»**. Контрольная сумма SHA-256 каждого релиза публикуется на [6i6.lol/setsuna](https://6i6.lol/setsuna) и в описании релиза.
+> **Windows SmartScreen:** Because SETSUNA is an independent build without a paid commercial EV code-signing certificate, Windows SmartScreen may show a warning on first launch. Click **More info → Run anyway**. Every release publishes its SHA-256 checksum on [6i6.lol/setsuna](https://6i6.lol/setsuna) and here in GitHub Releases.
 
 ---
 
-## 伍 · Горячие клавиши / Shortcuts
+## 伍 · Keyboard Shortcuts
 
-| Комбинация | Действие |
+| Shortcut | Action |
 | :--- | :--- |
-| **`Ctrl + Shift + Esc`** | Мгновенно открыть SETSUNA *(при включённой замене Task Manager)* |
-| **`Ctrl + Shift + M`** | Показать / скрыть плавающий HUD телеметрии поверх игр и окон |
-| **`Ctrl + K`** | Мгновенный переход к поиску процессов |
-| **`Esc`** | Закрыть Инспектор процесса или диалог |
+| **`Ctrl + Shift + Esc`** | Instantly open SETSUNA *(when IFEO Task Manager swap is enabled)* |
+| **`Ctrl + Shift + M`** | Toggle the floating obsidian telemetry HUD above games & apps |
+| **`Ctrl + K`** | Jump straight to Processes and focus the search bar |
+| **`Esc`** | Close Process Inspector or modal dialogs |
 
 ---
 
-## 陸 · Ссылки / Links
+<a id="support"></a>
 
-- **Официальная страница и скачивание:** [https://6i6.lol/setsuna](https://6i6.lol/setsuna)
-- **Полная документация (Wiki):** [https://6i6.lol/setsuna/wiki](https://6i6.lol/setsuna/wiki)
-- **Telegram канал автора:** [t.me/solnechniyre6enok](https://t.me/solnechniyre6enok)
-- **Баг-репорты и идеи:** [GitHub Issues](https://github.com/uh616/setsuna/issues)
+## 陸 · Support & Donate
+
+SETSUNA is **100% free**, ad-free, and ships with zero telemetry. If it saves you time and you'd like to support ongoing updates:
+
+- **Boosty:** [https://boosty.to/6i6/donate](https://boosty.to/6i6/donate)
+
+| Currency | Network | Address |
+| :--- | :--- | :--- |
+| **BTC** | Bitcoin | `bc1qh5ut8uzajnllk0c3sgxpu0pd7v0gfm5hlsp7vf` |
+| **LTC** | Litecoin | `LUw7eVZfJsUQC8eojaLdNf6cYAp7bxNVBU` |
+| **ETH** | Ethereum | `0xF02ba2AD6C5048f476c44BcDc7CAD4507908077e` |
+| **USDT** | TRC20 | `TCTLs8HpeL9N8p1v2vLMnYu3EfvGPx7ExB` |
+| **GRAM** | TON | `UQD9YIV41jh77mMTrs6rvG0s0hOubfMqH6DfA6MfySKBixHI` |
+| **USDT** | TON | `UQD9YIV41jh77mMTrs6rvG0s0hOubfMqH6DfA6MfySKBixHI` |
+
+---
+
+## 漆 · Links
+
+- **Official Website & Direct Download:** [https://6i6.lol/setsuna](https://6i6.lol/setsuna)
+- **Full Documentation / Wiki (EN & RU):** [https://6i6.lol/setsuna/wiki](https://6i6.lol/setsuna/wiki)
+- **Author Telegram:** [t.me/solnechniyre6enok](https://t.me/solnechniyre6enok)
+- **Bug Reports & Feature Requests:** [GitHub Issues](https://github.com/uh616/setsuna/issues)
 
 ---
 
