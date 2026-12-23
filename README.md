@@ -16,7 +16,7 @@
 <br />
 
 <h3>
-  <a href="https://6i6.lol/setsuna/SETSUNA.exe?v=1.0.10">⬇ Download SETSUNA.exe (6i6.lol CDN)</a>
+  <a href="https://6i6.lol/setsuna/SETSUNA.exe?v=1.1.0">⬇ Download SETSUNA.exe (6i6.lol CDN)</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/uh616/setsuna/releases/latest">GitHub Releases</a>
   &nbsp;·&nbsp;
@@ -78,7 +78,7 @@ Ships as a single portable **`SETSUNA.exe`** (~5.6 MB) with **`<30 ms`** tray wa
 3. *(Optional)* Open **System → Launch & Integration** and flip **Replace Built-In Windows Task Manager (IFEO)** — right-clicking the Taskbar → *Task Manager* and pressing `Ctrl + Shift + Esc` will instantly open SETSUNA (1-click rollback anytime; remember to toggle it off before moving or deleting `SETSUNA.exe`).
 
 ```text
-SHA-256 (v1.0.10): 17c28355e5652493d67b81fbbf5d46847fbccb3bd029964e4002a60b9e34e3c6
+SHA-256 (v1.1.0): 07275ba73aa1164039a1947625e2e03c6fcc8d7597af5f68fc4310d97a3eda5c
 ```
 
 > **Windows SmartScreen:** Because SETSUNA is an independent build without a paid commercial EV code-signing certificate, Windows SmartScreen may show a warning on first launch. Click **More info → Run anyway**. Every release publishes its SHA-256 checksum on [6i6.lol/setsuna](https://6i6.lol/setsuna) and here in GitHub Releases.
@@ -89,10 +89,12 @@ SHA-256 (v1.0.10): 17c28355e5652493d67b81fbbf5d46847fbccb3bd029964e4002a60b9e34e
 
 | Shortcut | Action |
 | :--- | :--- |
+| **`Ctrl + N`** | Create / run a new task (supports Browse & Run as Admin) |
 | **`Ctrl + Shift + Esc`** | Instantly open SETSUNA *(when IFEO Task Manager swap is enabled)* |
 | **`Ctrl + Shift + M`** | Toggle the floating obsidian telemetry HUD above games & apps |
 | **`Ctrl + K`** | Jump straight to Processes and focus the search bar |
-| **`Esc`** | Close Process Inspector or modal dialogs |
+| **`F1` / `?`** | Open the keyboard shortcuts cheat sheet |
+| **`Esc`** | Close Process Inspector, context menu, or modal dialogs |
 
 ---
 
