@@ -78,7 +78,7 @@ Ships as a single portable **`SETSUNA.exe`** (~5.6 MB) with **`<30 ms`** tray wa
 3. *(Optional)* Open **System → Launch & Integration** and flip **Replace Built-In Windows Task Manager (IFEO)** — right-clicking the Taskbar → *Task Manager* and pressing `Ctrl + Shift + Esc` will instantly open SETSUNA (1-click rollback anytime; remember to toggle it off before moving or deleting `SETSUNA.exe`).
 
 ```text
-SHA-256 (v1.0.6): 64ac994a30bd20c19e645629a59ea5e5d535b22235afa75c27159c51deca6ff8
+SHA-256 (v1.0.7): d342bacecaf9b2f4d4d8ee2abbc5381e9b9cfea3b6167a842b3c57395dc33fe7
 ```
 
 > **Windows SmartScreen:** Because SETSUNA is an independent build without a paid commercial EV code-signing certificate, Windows SmartScreen may show a warning on first launch. Click **More info → Run anyway**. Every release publishes its SHA-256 checksum on [6i6.lol/setsuna](https://6i6.lol/setsuna) and here in GitHub Releases.
