@@ -16,7 +16,7 @@
 <br />
 
 <h3>
-  <a href="https://6i6.lol/setsuna/SETSUNA.exe?v=1.2.3">⬇ Download SETSUNA.exe (6i6.lol CDN)</a>
+  <a href="https://6i6.lol/setsuna/SETSUNA.exe?v=1.2.4">⬇ Download SETSUNA.exe (6i6.lol CDN)</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/uh616/setsuna/releases/latest">GitHub Releases</a>
   &nbsp;·&nbsp;
@@ -66,7 +66,7 @@ Ships as a single portable **`SETSUNA.exe`** (~5.9 MB) with **`<30 ms`** tray wa
 | Compact PDH-free hybrid CPU heatmap (`P-Cores` / `E-Cores`) | **● Built-in** | — |
 | Smart script disambiguation (`python · server.py`, `ffmpeg · h264_nvenc`) & PE descriptions | **● Built-in** | — |
 | 4 process views: Grouped (merged apps), Tree, 60 FPS Flat list & **Treemap** | **● Built-in** | — |
-| **Drag & Drop** locked file & folder unlocker (Windows Restart Manager API) | **● Built-in** | — |
+| **Drag & Drop** Pre-Launch **VirusTotal File Scanner** (70+ AVs, upload & Recycle Bin) + File Unlocker | **● Built-in** | — |
 | Port lookup (`:8080`) & active TCP socket termination | **● Built-in** | — |
 | 1-click Quick Rescue: Standby RAM purge, Windows Audio, Explorer & DNS | **● Built-in** | — |
 | Customizable HUD overlay (Ghost transparent mode, VRAM, Watts, Net TX, Ping) | **● Built-in** | — |
@@ -83,7 +83,7 @@ Ships as a single portable **`SETSUNA.exe`** (~5.9 MB) with **`<30 ms`** tray wa
 3. *(Optional)* Open **System → Launch & Integration** and flip **Replace Built-In Windows Task Manager (IFEO)** — right-clicking the Taskbar → *Task Manager* and pressing `Ctrl + Shift + Esc` will instantly open SETSUNA (1-click rollback anytime; remember to toggle it off before moving or deleting `SETSUNA.exe`).
 
 ```text
-SHA-256 (v1.2.3): 8682e5b16024d5b6872b9a1895cc66d26aa524e34418aeb6e4a0296803ba703c
+SHA-256 (v1.2.4): 27c176afd12b20df954ad830570de0e29670eb59aa74cde7396ada3803d4b06d
 ```
 
 > **Windows SmartScreen:** Because SETSUNA is an independent build without a paid commercial EV code-signing certificate, Windows SmartScreen may show a warning on first launch. Click **More info → Run anyway**. Every release publishes its SHA-256 checksum on [6i6.lol/setsuna](https://6i6.lol/setsuna) and here in GitHub Releases.
