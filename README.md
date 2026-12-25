@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://6i6.lol/setsuna">
-  <img src="assets/banner.gif" alt="SETSUNA 刹那 — Fast Windows Task Manager" width="100%" />
+  <img src="assets/setsuna-hero.gif" alt="SETSUNA 刹那 — Fast Windows Task Manager" width="100%" />
 </a>
 
 <br /><br />
