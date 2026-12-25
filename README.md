@@ -16,7 +16,7 @@
 <br />
 
 <h3>
-  <a href="https://6i6.lol/setsuna/SETSUNA.exe?v=1.1.3">⬇ Download SETSUNA.exe (6i6.lol CDN)</a>
+  <a href="https://6i6.lol/setsuna/SETSUNA.exe?v=1.2.0">⬇ Download SETSUNA.exe (6i6.lol CDN)</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/uh616/setsuna/releases/latest">GitHub Releases</a>
   &nbsp;·&nbsp;
@@ -38,7 +38,7 @@
 <br />
 
 **SETSUNA (刹那 — "an instant")** is a native obsidian Task Manager and hardware telemetry hub built in **Rust + Tauri v2** for **Windows 10 / 11 (x64)**.  
-Ships as a single portable **`SETSUNA.exe`** (~5.6 MB) with **`<30 ms`** tray wakeup, direct SHA-256 verified auto-updates from **[6i6.lol](https://6i6.lol/setsuna)**, full **English & Russian** UI, and **0% cloud telemetry**.
+Ships as a single portable **`SETSUNA.exe`** (~5.9 MB) with **`<30 ms`** tray wakeup, direct SHA-256 verified auto-updates from **[6i6.lol](https://6i6.lol/setsuna)**, full **English & Russian** UI, 4 Japanese pigment themes (`朱 Shu · 金 Kin · 藍 Ai · 墨 Sumi`), and **0% cloud telemetry**.
 
 ---
 
@@ -55,16 +55,21 @@ Ships as a single portable **`SETSUNA.exe`** (~5.6 MB) with **`<30 ms`** tray wa
 | Capability | SETSUNA 刹那 | Windows Task Manager |
 | :--- | :---: | :---: |
 | Instant tray wakeup (`<30 ms`) + live CPU/RAM mini-meter tray icon | **● Built-in** | — |
+| Kernel-exact `NtQuerySystemInformation` process CPU & merged app grouping | **● Built-in** | Built-in |
+| **Smart Auto-RAM Cleaner** (Mem Reduct / ISLC rules, Soft zero-stutter mode & fullscreen guard) | **● Built-in** | — |
+| **CPU Auto-Balance** (ProBalance anti-stutter), **Game Profiles** & **SuperF4** (`Ctrl + Alt + F4`) | **● Built-in** | — |
+| 1-click **Mute Process Audio**, **Block Internet (Firewall)** & **Shutdown / Sleep on Exit** | **● Built-in** | — |
+| Live per-process **Network Speed (`↓ / ↑`)**, **Watch Process** sparklines & **VirusTotal API v3** | **● Built-in** | Partial |
+| Driverless **Disk S.M.A.R.T. health & NVMe/SSD temperatures** + **Hidden Miner Idle Trap** | **● Built-in** | — |
 | 30-day local SQLite load history with per-minute top process culprits | **● Built-in** | — *(60 sec)* |
 | Live GPU temperature, wattage, fans, clocks, VRAM & NVENC/NVDEC (NVIDIA NVML) | **● Built-in** | — |
 | Compact PDH-free hybrid CPU heatmap (`P-Cores` / `E-Cores`) | **● Built-in** | — |
-| Smart script disambiguation (`python · server.py`, `ffmpeg · h264_nvenc`) | **● Built-in** | — |
-| 4 process views: Grouped, Tree, virtualized 60 FPS Flat list & **Treemap** | **● Built-in** | — |
-| Process suspend (`NtSuspendProcess`), P/E-core presets, auto-rules & SHA-256 | **● Built-in** | — |
+| Smart script disambiguation (`python · server.py`, `ffmpeg · h264_nvenc`) & PE descriptions | **● Built-in** | — |
+| 4 process views: Grouped (merged apps), Tree, 60 FPS Flat list & **Treemap** | **● Built-in** | — |
 | **Drag & Drop** locked file & folder unlocker (Windows Restart Manager API) | **● Built-in** | — |
 | Port lookup (`:8080`) & active TCP socket termination | **● Built-in** | — |
 | 1-click Quick Rescue: Standby RAM purge, Windows Audio, Explorer & DNS | **● Built-in** | — |
-| Floating obsidian telemetry HUD overlay above games (`Ctrl + Shift + M`) | **● Built-in** | — |
+| Customizable HUD overlay (Ghost transparent mode, VRAM, Watts, Net TX, Ping) | **● Built-in** | — |
 | Full startup manager across all 7 Windows locations (incl. 32-bit & Store UWP) | **● Built-in** | Built-in |
 | Reversible 1-click Task Manager replacement (`IFEO`) + silent elevated autostart | **● Built-in** | — |
 | Direct SHA-256 auto-updates (`6i6.lol`) + opt-in local read-only MCP (`--mcp`) | **● Built-in** | — |
@@ -78,7 +83,7 @@ Ships as a single portable **`SETSUNA.exe`** (~5.6 MB) with **`<30 ms`** tray wa
 3. *(Optional)* Open **System → Launch & Integration** and flip **Replace Built-In Windows Task Manager (IFEO)** — right-clicking the Taskbar → *Task Manager* and pressing `Ctrl + Shift + Esc` will instantly open SETSUNA (1-click rollback anytime; remember to toggle it off before moving or deleting `SETSUNA.exe`).
 
 ```text
-SHA-256 (v1.1.3): e908b2707780b995953a25c786d7f1f188036a64e288a88c7a9b414451c2b4f6
+SHA-256 (v1.2.0): b2d8b68d11e16b12bfe476486c2fcf234d63fce6786465c7701d2f97026e719c
 ```
 
 > **Windows SmartScreen:** Because SETSUNA is an independent build without a paid commercial EV code-signing certificate, Windows SmartScreen may show a warning on first launch. Click **More info → Run anyway**. Every release publishes its SHA-256 checksum on [6i6.lol/setsuna](https://6i6.lol/setsuna) and here in GitHub Releases.
@@ -92,6 +97,7 @@ SHA-256 (v1.1.3): e908b2707780b995953a25c786d7f1f188036a64e288a88c7a9b414451c2b4
 | **`Ctrl + N`** | Create / run a new task (supports Browse & Run as Admin) |
 | **`Ctrl + Shift + Esc`** | Instantly open SETSUNA *(when IFEO Task Manager swap is enabled)* |
 | **`Ctrl + Shift + M`** | Toggle the floating obsidian telemetry HUD above games & apps |
+| **`Ctrl + Alt + F4`** | **SuperF4** — instantly force-kill a frozen foreground game or app |
 | **`Ctrl + K`** | Jump straight to Processes and focus the search bar |
 | **`F1` / `?`** | Open the keyboard shortcuts cheat sheet |
 | **`Esc`** | Close Process Inspector, context menu, or modal dialogs |
