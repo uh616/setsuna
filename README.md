@@ -16,7 +16,7 @@
 <br />
 
 <h3>
-  <a href="https://6i6.lol/setsuna/SETSUNA.exe?v=1.2.0">⬇ Download SETSUNA.exe (6i6.lol CDN)</a>
+  <a href="https://6i6.lol/setsuna/SETSUNA.exe?v=1.2.1">⬇ Download SETSUNA.exe (6i6.lol CDN)</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/uh616/setsuna/releases/latest">GitHub Releases</a>
   &nbsp;·&nbsp;
@@ -70,7 +70,7 @@ Ships as a single portable **`SETSUNA.exe`** (~5.9 MB) with **`<30 ms`** tray wa
 | Port lookup (`:8080`) & active TCP socket termination | **● Built-in** | — |
 | 1-click Quick Rescue: Standby RAM purge, Windows Audio, Explorer & DNS | **● Built-in** | — |
 | Customizable HUD overlay (Ghost transparent mode, VRAM, Watts, Net TX, Ping) | **● Built-in** | — |
-| Full startup manager across all 7 Windows locations (incl. 32-bit & Store UWP) | **● Built-in** | Built-in |
+| Full startup manager (7 Windows sources) + **Add any portable `.exe` to Startup** (incl. no-UAC Admin) | **● Built-in** | Partial |
 | Reversible 1-click Task Manager replacement (`IFEO`) + silent elevated autostart | **● Built-in** | — |
 | Direct SHA-256 auto-updates (`6i6.lol`) + opt-in local read-only MCP (`--mcp`) | **● Built-in** | — |
 
@@ -83,7 +83,7 @@ Ships as a single portable **`SETSUNA.exe`** (~5.9 MB) with **`<30 ms`** tray wa
 3. *(Optional)* Open **System → Launch & Integration** and flip **Replace Built-In Windows Task Manager (IFEO)** — right-clicking the Taskbar → *Task Manager* and pressing `Ctrl + Shift + Esc` will instantly open SETSUNA (1-click rollback anytime; remember to toggle it off before moving or deleting `SETSUNA.exe`).
 
 ```text
-SHA-256 (v1.2.0): b2d8b68d11e16b12bfe476486c2fcf234d63fce6786465c7701d2f97026e719c
+SHA-256 (v1.2.1): 54a2894618798a3c385d7981e5629714384e287961a4b79245deb708799b8f05
 ```
 
 > **Windows SmartScreen:** Because SETSUNA is an independent build without a paid commercial EV code-signing certificate, Windows SmartScreen may show a warning on first launch. Click **More info → Run anyway**. Every release publishes its SHA-256 checksum on [6i6.lol/setsuna](https://6i6.lol/setsuna) and here in GitHub Releases.
