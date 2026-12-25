@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://6i6.lol/setsuna">
-  <img src="assets/banner.png" alt="SETSUNA 刹那 — Obsidian Windows Task Manager" width="100%" />
+  <img src="assets/banner.png" alt="SETSUNA 刹那 — Fast Windows Task Manager" width="100%" />
 </a>
 
 <br /><br />
@@ -37,7 +37,7 @@
 
 <br />
 
-**SETSUNA (刹那 — "an instant")** is a native obsidian Task Manager and hardware telemetry hub built in **Rust + Tauri v2** for **Windows 10 / 11 (x64)**.  
+**SETSUNA (刹那 — "an instant")** is a fast, minimal Task Manager and hardware monitor built in **Rust + Tauri v2** for **Windows 10 / 11 (x64)**.  
 Ships as a single portable **`SETSUNA.exe`** (~5.9 MB) with **`<30 ms`** tray wakeup, direct SHA-256 verified auto-updates from **[6i6.lol](https://6i6.lol/setsuna)**, full **English & Russian** UI, 4 Japanese pigment themes (`朱 Shu · 金 Kin · 藍 Ai · 墨 Sumi`), and **0% cloud telemetry**.
 
 ---
@@ -96,7 +96,7 @@ SHA-256 (v1.2.6): b944f15507086399ff233883509ef2df6fb7af91a4fb253d2b6118602af5fe
 | :--- | :--- |
 | **`Ctrl + N`** | Create / run a new task (supports Browse & Run as Admin) |
 | **`Ctrl + Shift + Esc`** | Instantly open SETSUNA *(when IFEO Task Manager swap is enabled)* |
-| **`Ctrl + Shift + M`** | Toggle the floating obsidian telemetry HUD above games & apps |
+| **`Ctrl + Shift + M`** | Toggle the floating telemetry HUD above games & apps |
 | **`Ctrl + Alt + F4`** | **SuperF4** — instantly force-kill a frozen foreground game or app |
 | **`Ctrl + K`** | Jump straight to Processes and focus the search bar |
 | **`F1` / `?`** | Open the keyboard shortcuts cheat sheet |
