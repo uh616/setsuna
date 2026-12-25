@@ -16,7 +16,7 @@
 <br />
 
 <h3>
-  <a href="https://6i6.lol/setsuna/SETSUNA.exe?v=1.2.5">⬇ Download SETSUNA.exe (6i6.lol CDN)</a>
+  <a href="https://6i6.lol/setsuna/SETSUNA.exe?v=1.2.6">⬇ Download SETSUNA.exe (6i6.lol CDN)</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/uh616/setsuna/releases/latest">GitHub Releases</a>
   &nbsp;·&nbsp;
@@ -83,7 +83,7 @@ Ships as a single portable **`SETSUNA.exe`** (~5.9 MB) with **`<30 ms`** tray wa
 3. *(Optional)* Open **System → Launch & Integration** and flip **Replace Built-In Windows Task Manager (IFEO)** — right-clicking the Taskbar → *Task Manager* and pressing `Ctrl + Shift + Esc` will instantly open SETSUNA (1-click rollback anytime; remember to toggle it off before moving or deleting `SETSUNA.exe`).
 
 ```text
-SHA-256 (v1.2.5): 29a76fafe1982b5ee26ecf976527c9a50428dd14ca3d11e1422fe3770fd1d911
+SHA-256 (v1.2.6): b944f15507086399ff233883509ef2df6fb7af91a4fb253d2b6118602af5fecb
 ```
 
 > **Windows SmartScreen:** Because SETSUNA is an independent build without a paid commercial EV code-signing certificate, Windows SmartScreen may show a warning on first launch. Click **More info → Run anyway**. Every release publishes its SHA-256 checksum on [6i6.lol/setsuna](https://6i6.lol/setsuna) and here in GitHub Releases.
